@@ -1,0 +1,28 @@
+# Sensitive credentials and configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Azure and local development secrets
+.azure/
