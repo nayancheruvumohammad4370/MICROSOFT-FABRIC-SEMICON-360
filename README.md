@@ -1,69 +1,143 @@
-﻿# SEMICON 360 - Semiconductor Supply Chain Intelligence Platform
+﻿# SEMICON 360 – Semiconductor Supply Chain Intelligence Platform
 
-## End-to-End Data Engineering Project using Microsoft Fabric
+### End-to-End Data Engineering Project | Microsoft Fabric | SQL Server | PySpark | Delta Lake
 
-### Project Overview
+## 1. Project Overview
 
-SEMICON 360 is an end-to-end semiconductor supply chain data engineering project built using Microsoft Fabric, SQL Server, PySpark and Delta Lake.
+**SEMICON 360** is an end-to-end semiconductor supply chain data engineering platform built using Microsoft Fabric.
 
-The platform integrates data across suppliers, procurement, inventory, production, quality inspection, shipments and customer orders.
+The project integrates data across the complete supply chain lifecycle, covering suppliers, procurement, inventory, production, quality inspection, shipments, and customer orders.
 
-### Technology Stack
+The objective is to transform raw operational data into trusted, business-ready analytical datasets using a scalable Medallion Architecture.
 
-- Microsoft Fabric Data Factory
-- Microsoft Fabric Lakehouse
-- SQL Server
-- PySpark
-- Delta Lake
-- Medallion Architecture
-- Git and GitHub
+## 2. Technology Stack
 
-### Architecture
+| Technology | Purpose |
+|---|---|
+| Microsoft Fabric Data Factory | Data ingestion and orchestration |
+| Microsoft Fabric Lakehouse | Centralized data storage |
+| SQL Server | Source database and SQL operations |
+| PySpark | Data transformation and processing |
+| Delta Lake | Reliable data storage and management |
+| Medallion Architecture | Bronze, Silver and Gold processing |
+| Git & GitHub | Version control and project publishing |
 
-SQL Server -> Fabric Data Factory -> Bronze -> Silver -> Gold
+## 3. Architecture
 
-### Project Implementation
+```text
+             SQL Server
+                 |
+                 v
+       Fabric Data Factory
+                 |
+                 v
+           BRONZE LAYER
+       Raw Data Ingestion
+                 |
+                 v
+           SILVER LAYER
+     Cleansing & Transformation
+                 |
+                 v
+            GOLD LAYER
+      Business-Ready Datasets
+                 |
+                 v
+       Business Intelligence
+          & Reporting
+```
 
-**Bronze Layer**
-- Metadata-driven ingestion
-- 16 source business tables
-- Full and incremental loading
-- Watermark-based processing
+## 4. Project Implementation
 
-**Silver Layer**
-- PySpark data cleansing
-- Null and duplicate handling
+### Bronze Layer – Data Ingestion
+
+- Metadata-driven ingestion framework
+- Integration of 16 source business tables
+- Full and incremental data loading
+- Watermark-based incremental processing
+- Fabric Data Factory pipeline orchestration
+
+### Silver Layer – Data Transformation
+
+- PySpark-based data cleansing
+- Null value and duplicate handling
 - Data quality validation
-- SCD Type 1 and Type 2
-- Delta Lake MERGE and Time Travel
-- Change Data Feed and quarantine
+- Slowly Changing Dimensions (SCD Type 1 and Type 2)
+- Delta Lake MERGE operations
+- Delta Time Travel
+- Change Data Feed (CDF)
+- Quarantine handling for invalid records
 
-**Gold Layer**
-- 8 business analytical tables
-- Inventory and supplier performance
-- Procurement and production performance
-- Quality and shipment performance
-- Customer orders and supplier invoices
+### Gold Layer – Business Analytics
 
-### Validation Results
+Created 8 business analytical tables covering:
 
-| Layer | Tables | Result |
+- Inventory performance
+- Supplier performance
+- Procurement performance
+- Production performance
+- Quality performance
+- Shipment performance
+- Customer orders
+- Supplier invoices
+
+## 5. Validation Results
+
+| Layer | Tables | Validation |
 |---|---:|---|
 | Silver | 16 | Passed |
 | Gold | 8 | Passed |
-| Total | 24 | Passed |
-| Failed | 0 | 0 |
+| **Total** | **24** | **Passed** |
+| Failed | 0 | — |
 
-### Generative AI-Assisted Development
+All 24 Silver and Gold analytical tables passed the project's validation checks.
 
-Generative AI supported SQL scripting, synthetic data generation, PySpark transformation development and troubleshooting. All generated logic was reviewed and validated through execution and data-quality checks.
+## 6. Premium Business Reports
 
-### Project Disclaimer
+The project includes a consolidated PDF containing premium business reports developed from the analytical datasets.
 
-This project uses synthetic data for educational and portfolio demonstration purposes. It does not contain actual semiconductor company transactions.
+**[View SEMICON 360 – Premium Business Reports (PDF)](documentation/SEMICON360_Premium_Business_Reports.pdf)**
 
-### Author
+## 7. Generative AI-Assisted Development
+
+Generative AI was used as a development accelerator for:
+
+- SQL scripting assistance
+- Realistic synthetic data generation
+- PySpark transformation development
+- Troubleshooting and debugging support
+- Data validation and quality-check assistance
+
+All AI-assisted outputs were reviewed, executed, and validated before being incorporated into the project.
+
+## 8. Repository Structure
+
+```text
+SEMICON-360/
+│
+├── architecture/
+├── documentation/
+│   └── SEMICON360_Premium_Business_Reports.pdf
+├── notebooks/
+├── pipelines/
+├── screenshots/
+├── sql/
+│
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
+## 9. Project Disclaimer
+
+This project uses synthetic data for educational and portfolio demonstration purposes. It does not contain actual semiconductor company transactions or confidential business information.
+
+## 10. Author
 
 **N. Mohammad Lala Khan**
 
 Data Engineering | SQL | Microsoft Fabric | PySpark | Azure Data Engineering
+
+---
+
+**Engineering Data. Enabling Decisions.**
