@@ -1,28 +1,79 @@
+
+# ==========================================
+# SEMICON 360 - Git Ignore Configuration
+# ==========================================
+
 # Sensitive credentials and configuration
 .env
 .env.*
+.envrc
 *.key
 *.pem
 secrets.json
 credentials.json
+.azure/
 
 # Python and Jupyter
 __pycache__/
 *.py[cod]
+*.so
+*$py.class
 .ipynb_checkpoints/
 .venv/
 venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage*
+htmlcov/
+*.egg-info/
+
+# Python packaging and build
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+wheels/
+.Python
+.installed.cfg
+MANIFEST
+
+# Python environments
+conda-meta/
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
 
 # Logs and temporary files
 *.log
 *.tmp
 *.bak
+tempCodeRunnerFile.py
+
+# Database and local files
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
 
 # Windows and editor files
 Thumbs.db
 Desktop.ini
 .vscode/
 .idea/
+.spyderproject
+.spyproject
+.ropeproject
 
-# Azure and local development secrets
-.azure/
+# Other temporary and tool files
+.cache/
+.pybuilder/
+target/
+.streamlit/secrets.toml
